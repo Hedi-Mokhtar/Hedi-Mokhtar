@@ -1,7 +1,19 @@
-# Hey, I'm Hedi 👋
----
+# Hedi Mokhtar
 
-## 🛠️ Tech Stack
+I'm a full-stack software engineer based in France, with a focus on backend development. I've worked with Decathlon, Leroy Merlin, Société Générale, and SNCF Connect & Tech.
+
+I'm interested in software architecture, maintainability, performance optimization, and automation. I play volleyball and build tools for the club.
+
+## Personal projects
+
+- [FFVB Visuals](https://github.com/Hedi-Mokhtar/ffvb-visuals) collects volleyball match data and generates announcements and results graphics for Sport Joie Lille.
+- [Sport Joie Lille](https://github.com/Hedi-Mokhtar/sjl-front) is my club's website, built with Vue, TypeScript, and Tailwind CSS. [Visit the live site](https://sjl-front.vercel.app/).
+
+## Current work
+
+I'm exploring how to modernize legacy websites with AI coding assistants while improving maintainability and preserving SEO. I use GitHub Copilot, Claude Code, and OpenAI Codex in my development workflow.
+
+## Technology stack
 
 **Backend**
 
@@ -19,7 +31,7 @@
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?logo=vuedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 
-**DevOps & Cloud**
+**Infrastructure and tooling**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
